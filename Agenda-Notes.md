@@ -6,7 +6,7 @@ The meeting focused on discussing the Academic OSPO Working Group's structure an
 
 ### Next Steps
 
-- [ ] Ana: Create and send out a Doodle poll to find a better meeting time for the working group that accommodates more participants across time zones
+- [x] Ana: Create and send out a Doodle poll to find a better meeting time for the working group that accommodates more participants across time zones
 - [ ] Ana: Coordinate with Zach and Clara from Curious to schedule a listening session during an upcoming Curious deep dive meeting and gather input on needs and priorities
 - [ ] Group: Facilitate  connections between academic speakers and PyTorch webinars/blog posts, acting as a liaison for academic presentations
 - [ ] Matt: Review and consider adjusting the PyTorch conference Call for Proposals (CFP) to include more academic-focused topics, and follow up with Mark if needed. Explore the possibility of showcasing academic work at the PyTorch conference, in coordination with relevant teams
