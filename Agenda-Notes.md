@@ -1,8 +1,6 @@
 # Agenda Notes
 
-## June, 2026
-
-July, 2026
+## 📆 June, 2026
 
 The meeting focused on developing curriculum workstreams and outreach strategies to support PyTorch adoption in academic institutions:
 
