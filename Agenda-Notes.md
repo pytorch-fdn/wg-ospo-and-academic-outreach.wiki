@@ -1,5 +1,64 @@
 # Agenda Notes
 
+## June, 2026
+
+July, 2026
+
+The meeting focused on developing curriculum workstreams and outreach strategies to support PyTorch adoption in academic institutions:
+
+- Souvik and Sumantro shared updates on their work to create targeted curriculum paths for different user groups, including those interested in PyTorch internals and contributors, as well as those learning PyTorch from first principles
+
+- The group discussed conducting a survey across multiple academic institutions globally to better understand needs, barriers, and opportunities for PyTorch adoption in academic settings. Participants suggested piloting the survey with the CURIOUS network before broader distribution.
+
+- Stephanie Lieggi from CROSS/UCSC shared insights from a recent PyTorch meetup at UC Santa Cruz and offered to help identify potential blog post stories highlighting innovative academic use cases
+
+- The group also discussed the importance of connecting academic success stories to the working group’s mission and agreed to develop style guidance for marketing blog posts that promote Academic OSPO Working Group activities
+
+## Next Steps
+
+- [ ] Souvik and Sumantro: Finalize and share the draft survey for curriculum development, ensuring it covers multiple regions and types of institutions
+- [ ] Stephanie Lieggi: Share the PyTorch conference poster CFP with the CURIOUS network and the UC system
+- [ ] Stephanie Lieggi and Zach: Pilot the draft survey with the CURIOUS network and provide feedback
+- [ ] Stephanie Lieggi, Sudhir, and others: Identify and share stories of PyTorch use in academia for potential blog posts
+- [ ] Sumantro: Invite university professors and students to future working group meetings to provide context and feedback on the survey and curriculum plans
+- [ ] Ana: Draft style guidance for blog posts, including a call to action for the Academic OSPO Working Group, to be shared with the Marketing Committee by July 15.
+- [ ] Andrea and Vijay: Collaborate with the working group to reframe the TinyTorch blog post to highlight its academic origins and potential transition into the PyTorch ecosystem.
+- [ ] Andrea: Share the link to the TinyTorch blog post draft with the working group for review and input.
+- [ ] Ana: Share the meeting notes and action items with the group
+-[ ] Ana: Coordinate with the Marketing Committee on July 15 to present the outreach and discoverability plans
+
+## Summary
+
+**PyTorch Curriculum Development Workstream:** 
+
+The team reviewed past meeting action items, with a focus on building the curriculum workstream. Souvik shared an update on efforts to work with Professor Vijay from Harvard on a survey for three distinct interest groups: people interested in PyTorch internals, AI/ML master’s students who want to learn best practices, and people interested in adopting PyTorch without an AI/ML background
+
+The team discussed initially focusing on curriculum for the PyTorch internals group, as well as a separate track for learners approaching PyTorch from first principles. Participants also discussed the possibility of reusing components from Vijay’s TinyTorch initiative
+
+- PyTorch Curriculum Mapping Initiative: Souvik discussed plans to map PyTorch components and collaborate with universities in APAC, including IITs and the National University of Singapore, to design curriculum that enables professors to use PyTorch effectively. He also mentioned working with Sumantro on a detailed write-up of the plan
+
+Ana suggested sharing a survey with universities worldwide, including UC Santa Cruz, to gather input on their needs. Souvik agreed to consider this approach and emphasized the need for more specific survey questions tailored to different university cohorts
+
+- First Principles Curriculum Development Approach: The team discussed implementing a first principles approach to curriculum development. Souvik explained that this means breaking down PyTorch concepts into more intuitive forms rather than starting from abstraction
+
+Sumantro presented a PR outlining two tracks: a modular curriculum using first principles and an industry-specific approach, with a survey phase planned before proceeding. The discussion included potential collaborations with universities in India, Singapore, and the US. Stephanie suggested expanding the outreach to include European universities through the CURIOUS network. The team agreed to make the approach more welcoming to potential collaborators while maintaining focus on the planned survey and discovery phase
+
+- PyTorch Academic Survey Planning: The team discussed plans to conduct a survey about PyTorch usage in academic institutions. They agreed to pilot the survey with the CURIOUS network first, leveraging existing relationships with Stephanie and Seth before expanding it more broadly
+
+Stephanie shared experience from a previous successful survey conducted across the UC system and suggested leveraging the existing network of open source offices across UC campuses for the pilot. The group also discussed expanding the survey to include universities across different regions, including North Carolina, Czech Republic, Germany, France, Spain, and Australia, to gather broader demographic insights.
+
+- PyTorch Education Survey Development: The group discussed developing a survey to better understand barriers and opportunities for PyTorch adoption in educational settings. Souvik and Sudhir explained that they want to capture students’ demographic backgrounds and technical trajectories, rather than only asking basic usage questions
+
+The discussion focused in particular on understanding the difference between foundational mathematical knowledge and PyTorch syntax knowledge. The team agreed to create a draft survey prototype and coordinate with the marketing team to spread awareness and support outreach once the survey is developed
+
+**PyTorch Academic Discoverability Workstream**
+
+- The team discussed plans to highlight academic use cases of PyTorch through blog posts and marketing materials. Stephanie agreed to help identify potential stories from UC system institutions, including recent student work on autonomous vehicles and chemistry applications
+
+- Andrea and Vijay are preparing a blog post about TinyTorch, which will be revised to emphasize its academic origins and potential transition into the PyTorch Foundation ecosystem
+
+- The group agreed to include calls to action in blog posts directing readers to join the Academic OSPO Working Group. Ana will draft style guidance for these posts and present it to the Marketing Committee on July 15
+
 ## 📆 May, 2026
 
 The group discussed the working group’s mission, roles, and initial workstreams, with a focus on supporting academic engagement with the PyTorch ecosystem and identifying academic projects that could potentially become PyTorch Foundation ecosystem projects.
