@@ -1,5 +1,42 @@
 # Agenda Notes
 
+## 📆 May, 2026
+
+The group discussed the working group’s mission, roles, and initial workstreams, with a focus on supporting academic engagement with the PyTorch ecosystem and identifying academic projects that could potentially become PyTorch Foundation ecosystem projects.
+
+The group reviewed possible working group roles and areas of ownership, including curriculum development, community and event coordination, and liaison work between academic communities and the PyTorch Foundation. Participants discussed creating educational content that could serve as an on-ramp for students and early-stage practitioners learning PyTorch and deep learning fundamentals from first principles, before moving into full production-grade PyTorch usage.
+
+The group also discussed how to better connect academic researchers with PyTorch marketing and community channels, including blog posts, webinars, presentations, and conference opportunities. The meeting concluded with agreement to create GitHub issues to continue developing curriculum ideas and marketing collaboration strategies.
+
+### Next Steps
+
+* Ana: Create a new issue in the working group repository to start discussion on curriculum development and modules for academia, inviting interested members to contribute ideas and take leadership roles.
+* Steven: Raise academic content collaboration and marketing alignment in the internal PyTorch Marketing Committee Slack channel, and try to include it as an agenda item for the next marketing meeting.
+* Steven: Share the blog post submission link and relevant information in the OSPO and academic outreach PyTorch Slack channel for interested group members.
+* Michelle: Follow up with Jennifer from marketing to determine the best way for the marketing team to engage with the academic working group, including whether they should join meetings periodically or whether the working group should present to the marketing committee.
+* Group: Review and provide input on the curriculum workstream issue once created, and consider volunteering to lead or contribute to curriculum-related activities.
+* Souvik: Share relevant introductory deep learning chapters from his book with the working group for potential reuse or inspiration in curriculum development.
+* Ana: Welcome and send onboarding information to the two new Red Hat participants, and continue outreach to other potential new members.
+* Steven: Review the open issue related to connecting with the marketing team and provide feedback or suggestions on possible collaboration tracks and content types.
+
+### Summary
+
+* **Working Group Roles and Participation:** The group discussed working group roles, participation, and how members can contribute to the group’s initial activities. Michelle clarified that she and her colleagues support the working group on governance and legal matters, but do not direct the group’s strategy or operations. Ana noted the need to onboard two new Red Hat participants and mentioned that Jennifer from marketing had not yet responded about joining future meetings. The group also noted that SATS may join future meetings after schedule adjustments.
+
+* **Working Group and Marketing Coordination:** Ana raised the need for better coordination between the working group and the PyTorch marketing team to help academic researchers gain visibility for their work through PyTorch channels, including blog posts, webinars, conferences, and other content opportunities. Michelle suggested that the working group could present at the monthly marketing committee meeting, and Steven offered to serve as a liaison between the working group and the PyTorch Marketing Committee.
+
+* **Introductions and Academic Education Context:** Participants introduced themselves, including Ana Jimenez, George Chellappa, Sumantra, Souvik, Steven, Andrea, and Vijay. Vijay shared his work teaching AI engineering and building educational materials, including TinyTorch, a framework designed to help students understand the inner workings of PyTorch and deep learning systems. The discussion helped connect educational initiatives with the working group’s broader goals around academic outreach and student support.
+
+* **Working Group Progress Update:** Ana provided an update on the working group’s progress, including the development of a charter outlining the mission, vision, and initial workstreams. These include curriculum development, academic engagement, liaison roles between the PyTorch Foundation ecosystem and academic communities, and identifying potential new projects. Ana explained that upcoming meetings should help identify concrete workstreams where members can contribute and create GitHub issues to track progress.
+
+* **Supporting Students and Academic Projects:** The group discussed the motivation for creating a PyTorch Foundation working group focused on academic outreach, student support, and early-stage projects in the PyTorch ecosystem. Sumantra shared his interest in helping students learn open source software practices in a sustainable way. George outlined two goals: supporting academic startups and identifying promising academic projects that could help expand the PyTorch Foundation ecosystem.
+
+* **Curriculum Development Workstream:** The group discussed possible curriculum development roles and workstreams. Sumantra nominated Shobhit based on his industry experience and work supporting an APAC-wide community. Souvik shared his motivation to help bridge the learning gap for deep learning beginners, especially in the region. Participants discussed the need for introductory materials that could help non-machine learning engineers and students understand deep learning concepts before moving into production-grade PyTorch usage.
+
+* **First Principles and PyTorch Learning Pathways:** Participants discussed how to balance teaching from first principles with teaching practical PyTorch usage. The group explored whether educational materials should begin with simple implementations using NumPy or similar tools before transitioning into PyTorch. The goal would be to help learners understand the fundamentals of deep learning while still creating a pathway toward real PyTorch ecosystem adoption.
+
+* **Content Collaboration Opportunities:** Steven highlighted opportunities for collaboration with the PyTorch Marketing Committee, especially around introductory content, academic research stories, and practical educational materials. The group discussed using public PyTorch channels to highlight academic work and create clearer pathways for researchers to share their projects with the broader community.
+
 ## 📆 April, 2026
 
 The meeting focused on discussing the Academic OSPO Working Group's structure and next steps. The participants addressed challenges with meeting timing that accommodates participants across different time zones, particularly India and Europe. They clarified that while the working group is not funded, it can propose budget requests to the PyTorch board for specific initiatives. The group identified three key focus areas: educating academia on open source practices, providing PyTorch training materials for TAs, and developing a pipeline for promising open source projects. They decided to hold listening sessions with the Curious community to gather concrete requirements and proposals, rather than relying on GitHub issues. The group also discussed facilitating academic presentations at PyTorch webinars and conferences as a way to engage the community and provide concrete benefits to academic participants.
