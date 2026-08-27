@@ -1,5 +1,55 @@
 # Agenda Notes
 
+## 📆 August, 2026
+
+The group focused on planning a Day Zero academic community event at PyTorch Conference North America. The proposed half-day event will take place on Monday, October 19, from 9:00 a.m. to noon and will feature lightning talks from academic projects using PyTorch, followed by hands-on sessions designed to help projects adopt sustainable open source and community practices.
+
+Participants discussed the event format, project-selection process, attendance criteria, registration logistics, and communications plan. The event is expected to accommodate approximately 50 participants and feature between five and ten academic projects. Project proposals will be collected through a GitHub issue form and reviewed by an organizing committee.
+
+The group also discussed coordinating with the U.S. Research Software Engineering Conference and potentially organizing a joint social event. Remaining details—including ticketing, registration approvals, attendee fees, speaker access, and the event’s official name—will be confirmed with the PyTorch Conference events team.
+
+### Next Steps
+
+
+- [ ] Michelle: Check with Deb about ticketing options for the Day Zero event, including pricing, the possibility of a separate or add-on ticket, speaker access, and support for participants unable to cover the cost.
+- [ ] Zach: Follow up with Michelle regarding ticketing options.
+- [ ] Sumantro: Finalize and publish the event announcement, including a link to the GitHub issue form for project submissions.
+- [ ] Sumantro: Create and publish the GitHub issue form for project submissions.
+- [ ] George: Create a shared Google document consolidating the event details and circulate it for input.
+- [ ] George, Sumantro, and Souvik: Review and approve project submissions and attendee registrations.
+- [ ] George, Sumantro, Souvik, Michelle, and Naomi: Meet after the Call for Proposals closes to finalize the selected projects and speakers.
+- [ ] Naomi: Incorporate the new notes into the existing event proposal and create a spreadsheet template for the agenda.
+- [ ] Naomi: Coordinate with Deb and the events team on registration logistics, including the waitlist, attendee approvals, badge management, and attendance limits.
+- [ ] Sumantro: Add an agenda section to the event proposal.
+- [ ] Zach: Connect Alex Kupos, an organizer of the U.S. Research Software Engineering Conference, with Michelle to explore a possible crossover social event.
+- [ ] George: Provide Naomi with the event’s official name by the end of the week.
+- [ ] Sumantro, George, and Souvik: Finalize the blog post and provide the required event information to Deb by Friday.
+- [ ] Sumantro: Open the Call for Proposals for project submissions, targeting August 31 as the opening date and keeping submissions open for two weeks.
+- [ ] Zach, Stephanie Lieggi, and the CROSS/UCSC community: Promote the event through their networks, including the Curious community.
+
+### Summary
+
+* **Day Zero Academic Community Event:** The group discussed plans for a half-day event during Day Zero of PyTorch Conference North America in San Jose. The event is planned for Monday, October 19, from 9:00 a.m. to noon and is expected to accommodate approximately 50 participants.
+
+* **Lightning Talks and Hands-on Support:** The proposed program will feature between five and ten lightning talks from academic projects using PyTorch. The talks will be followed by hands-on sessions to help participating projects strengthen their governance, contribution processes, community practices, and readiness for broader ecosystem engagement.
+
+* **Project Eligibility and Selection:** Projects will submit proposals through a GitHub issue form. The group discussed criteria such as having a public GitHub repository and using an OSI-approved open source license. It was clarified that these criteria are especially relevant when evaluating projects for potential PyTorch Foundation ecosystem support and may not be mandatory for every lightning-talk applicant.
+
+* **Call for Proposals:** The group plans to run a lightweight, two-week Call for Proposals using a GitHub issue form. The target opening date is August 31. George, Sumantro, and Souvik will review submissions, with the final selection of projects and speakers taking place after the submission window closes.
+
+* **Registration and Attendance:** Attendance will be capped at approximately 50 people. The group discussed using an approval or waitlist process to ensure that academics, researchers, students, postdoctoral researchers, project maintainers, and other intended participants have access to the event.
+
+* **Ticketing and Fees:** Participants discussed charging a nominal registration fee—potentially $25—to encourage attendance and reduce no-shows. The events team still needs to confirm whether the event will require a separate ticket or an add-on to the main conference registration, as well as whether financial support or fee waivers can be offered.
+
+* **Speakers and Badge Management:** The group identified several open questions concerning conference badges, speaker tickets, and access for participants who may not be registered for the main PyTorch Conference. Naomi and Michelle will work with the events team to confirm the available options.
+
+* **Communications and Marketing:** The organizing team will prepare a blog post announcing the event and linking to the project-submission form. Once the details are confirmed, the main conference team will assist with promotion. Working group members and partner communities will also publicize the opportunity through their networks.
+
+* **Coordination with the RSE Community:** The group noted a possible scheduling overlap with the U.S. Research Software Engineering Conference. Zach will connect its organizers with Michelle to investigate coordination opportunities, including a possible joint social event near the convention center.
+
+* **Event Documentation and Agenda:** George will consolidate the event information in a shared document, while Naomi will integrate the notes into the existing proposal and prepare an agenda spreadsheet. The detailed agenda and final event name remain to be confirmed.
+
+
 ## 📆 June, 2026
 
 The meeting focused on developing curriculum workstreams and outreach strategies to support PyTorch adoption in academic institutions:
