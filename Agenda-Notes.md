@@ -1,5 +1,29 @@
 # Agenda Notes
 
+## 📆 December 16, 2026
+
+The working group approved the charter changes that align its activities with the approved 2027 budget. Sumantro merged the pull request. The charter still needs TAC approval, and the group plans to request a vote at the January 2027 meeting.
+
+The group also agreed on how to make funding decisions and organize work in GitHub. Members explored an academic track and travel grants for students and researchers at PyTorch conferences.
+
+### Next Steps
+
+* **Ana** will submit the charter for a January vote through the TAC agenda project in GitHub.
+* **Ana** will update the charter and README to cover chair roles and terms, voting procedures, and membership requirements. The co-chairs will be the initial voting members.
+* **Sumantro** will create GitHub issue templates and a tracker issue for each 2027 theme, with sub-issues for individual tasks. **Ana** will review the changes.
+* **Ana** will join the marketing committee meeting to discuss promotion and survey tools, including SurveyMonkey and the internal platform.
+* **Ana** will email Deb after the marketing call about piloting an academic track in Amsterdam and creating a separate application form for academic travel grants.
+* **George** will open a GitHub issue proposing how to divide scholarship funds among the four PyTorch events in North America, Europe (Amsterdam), China, and India for group feedback.
+* **George** will review existing grant programs and draft eligibility and participation requirements for academic travel grants.
+* **Michelle** will consult Deb on the events team about which application platform to use and how to keep submissions confidential.
+
+### Summary
+
+* **Funding decisions and voting rights.** The co-chairs will initially vote on funding decisions. The group agreed to consider extending voting rights to active contributors. Repository contributions will count toward participation. The group discussed a requirement to attend four of the last six meetings but agreed that attendance alone should not determine eligibility.
+* **Planning for 2027.** Ana proposed reviewing open issues and grouping related tasks under broader themes. Sumantro offered to draw on his experience with CoreOS to set up the trackers and templates.
+* **Academic outreach.** Michelle shared that many researchers she met at NeurIPS in Australia use PyTorch daily but are unfamiliar with the PyTorch Foundation. The group discussed staffing booths at regional events and piloting an academic track in Europe before expanding to China and India.
+* **Travel grants.** Members discussed whether applicants should submit a talk or poster proposal to qualify for funding. The group also considered promoting grants in China through WeChat and collecting applications through HubSpot or Asana. Eligibility criteria, regional allocations, and the application platform remain open.
+
 ## 📆 August, 2026
 
 The group focused on planning a Day Zero academic community event at PyTorch Conference North America. The proposed half-day event will take place on Monday, October 19, from 9:00 a.m. to noon and will feature lightning talks from academic projects using PyTorch, followed by hands-on sessions designed to help projects adopt sustainable open source and community practices.
